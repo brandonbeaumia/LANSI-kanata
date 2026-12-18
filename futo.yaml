@@ -1,0 +1,53 @@
+name: "Single Layer"
+attributes:
+  moreKeyMode: OnlyExplicit
+  shiftable: true
+rows:
+  - letters:
+      - ["q", "`"]
+      - ["w", "~"]
+      - { type: base, spec: "e", moreKeys: ["-", "_"], hint: "- _" }
+      - { type: base, spec: "r", moreKeys: ["\u005C", "\u007C"], hint: "\u005C \u007C" }
+      - { type: base, spec: "t", moreKeys: ["[", "{"], hint: "[ {" }
+      - { type: base, spec: "y", moreKeys: ["]", "}"], hint: "] }" }
+      - ["u", "+"]
+      - ["i", "="]
+      - { type: base, spec: "o", moreKeys: [";", ":"], hint: "; :" }
+      - ["p", "\u0022"]
+  - letters:
+      - ["a", "1"]
+      - ["s", "2"]
+      - ["d", "3"]
+      - ["f", "4"]
+      - ["g", "5"]
+      - ["h", "6"]
+      - ["j", "7"]
+      - ["k", "8"]
+      - ["l", "9"]
+      - ["'", "0"]
+  - letters:
+      - $shift
+      - ["z", "&"]
+      - { type: base, spec: "x", moreKeys: ["*", "^"], hint: "* ^" }
+      - { type: base, spec: "c", moreKeys: ["/", "%|%"], hint: "/ %" }
+      - { type: base, spec: "v", moreKeys: ["(", "<"], hint: "( <" }
+      - { type: base, spec: "b", moreKeys: [")", ">"], hint: ") >" }
+      - { type: base, spec: "n", moreKeys: ["$", "#"], hint: "$ #" }
+      - { type: base, spec: "m"}
+      - $delete
+  - bottom:
+      - $action
+      - {type: base, spec: ","}
+      - type: space
+        attributes: { width: Grow }
+      - type: flick
+        label: "."
+        primary: "."
+        up: "!"
+        left: ","
+        right: "?"
+        attributes:
+          labelFlags:
+            hasHintLabel: true
+            autoXScale: true
+      - $enter
