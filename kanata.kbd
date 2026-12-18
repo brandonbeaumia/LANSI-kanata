@@ -5,7 +5,7 @@
 
 #####    Welcome to Lean ANSI!    #####
 
-LANSI is broadly compatible, configured to improve most keys found on laptops while remaining fully functional with as few as 39 keys. 
+LANSI is broadly compatible, configured to improve most keys found on laptops while remaining fully functional with as few as 38 keys. 
 Nearly all QWERTY defaults remain, and additional functionality should not interfere with current muscle memory.
 It features ultra-fast latency-free typing without misfires by avoiding alpha key overloading. Death to home row mods!
 It leans away from timing pressure and timing dependency for all but the most rarely used keys and features.
